@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ColorForge</title>
+    <style>
+        :root {
+            --accent: #5C6BC0;
+            --accent-light: #7986CB;
+            --bg: #F7F7FA;
+            --card: #FFFFFF;
+            --text: #1A1A2E;
+            --text-secondary: #5A5A72;
+            --border: #E0E0EC;
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        header {
+            background: var(--card);
+            border-bottom: 1px solid var(--border);
+            padding: 28px 0;
+        }
+
+        .header-inner {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--accent);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .logo-icon svg {
+            width: 30px;
+            height: 30px;
+        }
+
+        .logo-text h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--text);
+            letter-spacing: -0.3px;
+        }
+
+        .logo-text p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        .policy-meta {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 18px 22px;
+            margin-bottom: 36px;
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .meta-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+        }
+
+        .meta-value {
+            font-size: 14px;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .summary-box {
+            background: var(--accent);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        .summary-box h2 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .summary-points {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .summary-points li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+            opacity: 0.95;
+        }
+
+        .summary-points li::before {
+            content: "✓";
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+
+        section h2 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-number {
+            background: var(--accent);
+            color: white;
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        p {
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 0;
+            list-style: none;
+            margin-bottom: 12px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 8px;
+            font-size: 15px;
+            color: var(--text);
+        }
+
+        ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background: #F0F1FC;
+            border-left: 3px solid var(--accent);
+            border-radius: 0 8px 8px 0;
+            padding: 14px 18px;
+            margin: 14px 0;
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 600px) {
+            .header-inner { padding: 0 16px; }
+            main { padding: 28px 16px 60px; }
+            section { padding: 20px; }
+            .policy-meta { gap: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="logo-icon">
+            <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 3C8.37 3 3 8.37 3 15C3 21.63 8.37 27 15 27C16.66 27 18 25.66 18 24C18 23.28 17.73 22.62 17.29 22.13C16.87 21.65 16.6 21.02 16.6 18.35C16.6 16.36 18.22 14.75 20.22 14.75H22.5C26.09 14.75 29 11.84 29 8.25C29 5.1 22.18 3 15 3Z" fill="white" opacity="0.9"/>
+                <circle cx="9" cy="13.5" r="2.5" fill="#FF6B6B"/>
+                <circle cx="14" cy="8" r="2.5" fill="#FFD93D"/>
+                <circle cx="20" cy="9" r="2.5" fill="#6BCB77"/>
+            </svg>
+        </div>
+        <div class="logo-text">
+            <h1>ColorForge</h1>
+            <p>Privacy Policy</p>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <div class="policy-meta">
+        <div class="meta-item">
+            <span class="meta-label">Effective Date</span>
+            <span class="meta-value">June 8, 2026</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">Last Updated</span>
+            <span class="meta-value">June 8, 2026</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">App Version</span>
+            <span class="meta-value">1.0</span>
+        </div>
+     
+    </div>
+
+    <div class="summary-box">
+        <h2>The Short Version</h2>
+        <ul class="summary-points">
+            <li>ColorForge does not collect any personal data from you</li>
+            <li>No internet connection is required or used by this app</li>
+            <li>All your saved colors are stored locally on your device only</li>
+            <li>We do not use analytics, advertising, or tracking of any kind</li>
+            <li>We do not share any data with third parties — there is no data to share</li>
+        </ul>
+    </div>
+
+    <section>
+        <h2><span class="section-number">1</span> Introduction</h2>
+        <p>This Privacy Policy describes how <strong>ColorForge</strong> ("the App"), developed by <strong>Mubeen Apps</strong>, handles information when you use the application on your Android device.</p>
+        <p>ColorForge is a color palette generator app. Its sole purpose is to generate random colors, display their color codes, and allow you to save your favorite colors locally on your device. By design, the App requires no network access and collects no personal information.</p>
+        <p>We encourage you to read this policy so you can understand exactly how the App works with respect to your privacy.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">2</span> Information We Collect</h2>
+        <p><strong>We collect no personal information.</strong></p>
+        <p>ColorForge does not collect, store, transmit, or process any personally identifiable information (PII). This includes, but is not limited to:</p>
+        <ul>
+            <li>Your name, email address, or phone number</li>
+            <li>Your device's unique identifiers (IMEI, advertising ID, etc.)</li>
+            <li>Your location data</li>
+            <li>Your contacts, photos, or files</li>
+            <li>Usage analytics or behavioral tracking data</li>
+            <li>Crash reports sent to external servers</li>
+        </ul>
+        <div class="highlight-box">
+            The only data ColorForge stores is the list of color HEX codes and names that you choose to save as favorites. This data is stored exclusively in a local SQLite database on your device and never leaves it.
+        </div>
+    </section>
+
+    <section>
+        <h2><span class="section-number">3</span> Internet Access and Permissions</h2>
+        <p>ColorForge does <strong>not</strong> request Internet permission and does not make any network connections. The App works entirely offline.</p>
+        <p>The only Android permission the App uses is access to the device clipboard (<code>CLIPBOARD_SERVICE</code>), which is used solely to copy HEX color codes to your clipboard when you tap the copy button. This is a standard Android system service and does not transmit any data externally.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">4</span> Local Data Storage</h2>
+        <p>When you save a color to your favorites, the following data is stored locally in an SQLite database on your device:</p>
+        <ul>
+            <li>The HEX color code (e.g., #4A90E2)</li>
+            <li>A color name (e.g., "Royal Blue")</li>
+            <li>The color integer value (for display purposes)</li>
+            <li>The timestamp of when you saved it</li>
+        </ul>
+        <p>This data is stored only on your device, accessible only to the ColorForge app, and is deleted when you uninstall the app or use the "Clear All" function within the app.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">5</span> Third-Party Services</h2>
+        <p>ColorForge does <strong>not</strong> integrate with any third-party services, SDKs, or libraries that collect data. There are no advertising networks, analytics platforms, or crash reporting services embedded in the App.</p>
+        <p>We do not share any information with third parties because no information is collected in the first place.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">6</span> Children's Privacy</h2>
+        <p>ColorForge is a general-purpose utility app suitable for all ages. We do not knowingly collect any personal information from anyone, including children under the age of 13 (or the applicable age in your jurisdiction).</p>
+        <p>Since the App collects no data whatsoever, it is safe for use by children.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">7</span> Data Security</h2>
+        <p>Your favorite colors are stored in a standard Android SQLite database, protected by the Android operating system's application sandboxing. No other application can access this data without root access to your device.</p>
+        <p>Since no data is transmitted over the internet, there is no risk of data interception during transmission.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">8</span> Your Rights</h2>
+        <p>Because we collect no personal data, there is no personal data for us to provide, correct, or delete on our end. However, you have full control over your data within the App:</p>
+        <ul>
+            <li>You can delete individual saved colors at any time from the Favorites screen</li>
+            <li>You can delete all saved colors using the "Clear All" button</li>
+            <li>You can uninstall the App at any time, which will remove all locally stored data</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2><span class="section-number">9</span> Changes to This Policy</h2>
+        <p>If we update this Privacy Policy in the future, we will update the "Last Updated" date at the top of this document. For significant changes, we will notify users through an app update.</p>
+        <p>We encourage you to review this policy periodically to stay informed about how we protect your privacy.</p>
+    </section>
+
+    <section>
+        <h2><span class="section-number">10</span> Contact Us</h2>
+        <p>If you have questions or concerns about this Privacy Policy, you may contact us at:</p>
+        <p>
+            <strong>Developer:</strong> Mubeen Apps<br />
+            <strong>Email:</strong> <a href="mailto:mobeenapps271@gmail.com">mobeenapps271@gmail.com</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Mubeen Developer · ColorForge · All rights reserved</p>
+    <p style="margin-top: 6px;">This privacy policy was last reviewed on June 8, 2026.</p>
+</footer>
+
+</body>
+</html>
